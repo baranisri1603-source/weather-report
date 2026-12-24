@@ -71,6 +71,5 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ## GitHub Pages
 
-The `master` branch is deployed to GitHub Pages by the workflow in `.github/workflows/deploy.yml`.
-In the repository settings, set **Pages > Build and deployment > Source** to **GitHub Actions**.
-The app is configured for the project URL `https://baranisri1603-source.github.io/week-8-react-utility/`.
+GitHub Pages publishes the root of the `main` branch. To deploy an update, run `npm run build`, copy the contents of `build` into the repository root, and push the changes to `main`.
+The app is configured for the project URL `https://baranisri1603-source.github.io/weather-report/`.

@@ -2,7 +2,7 @@
   "name": "weather",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://baranisri1603-source.github.io/week-8-react-utility",
+  "homepage": "https://baranisri1603-source.github.io/weather-report",
   "dependencies": {
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^6.9.1",
