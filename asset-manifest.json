@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/week-8-react-utility/static/css/main.24fae8fa.css",
+    "main.js": "/week-8-react-utility/static/js/main.75766b8e.js",
+    "static/js/453.a1ccee0d.chunk.js": "/week-8-react-utility/static/js/453.a1ccee0d.chunk.js",
+    "index.html": "/week-8-react-utility/index.html",
+    "main.24fae8fa.css.map": "/week-8-react-utility/static/css/main.24fae8fa.css.map",
+    "main.75766b8e.js.map": "/week-8-react-utility/static/js/main.75766b8e.js.map",
+    "453.a1ccee0d.chunk.js.map": "/week-8-react-utility/static/js/453.a1ccee0d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.24fae8fa.css",
+    "static/js/main.75766b8e.js"
+  ]
+}
